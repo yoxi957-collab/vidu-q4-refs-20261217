@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blending 15 Visual References and 3 Audio Cues in Vidu Q4</title>
+<meta name="description" content="Vidu Q4 accepts up to 15 image references and 3 audio clips across 3-to-16-second shots from 540p up to 4K. Pairing 540p scouting with 1080p or 4K final exports prevents wasted credit burn.">
+<style>
+  :root { --bg: #FAF9F6; --fg: #18181B; --muted: #52525B; --border: #E4E4E7; --accent: #C2532B; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.72; }
+  main { max-width: 780px; margin: 0 auto; padding: 48px 24px 80px; }
+  .meta { font-size: 14px; color: var(--muted); margin-bottom: 14px; }
+  h1 { font-size: 34px; line-height: 1.22; margin: 0 0 18px; letter-spacing: -0.02em; }
+  .cover { width: 100%; height: auto; border-radius: 14px; margin: 18px 0 24px; display: block; }
+  .tldr { font-size: 19px; line-height: 1.55; color: #27272A; background: #F1EFEA; padding: 18px 22px; border-left: 4px solid var(--accent); border-radius: 8px; margin: 0 0 32px; }
+  h2 { font-size: 23px; margin: 34px 0 14px; line-height: 1.3; }
+  p { margin: 0 0 16px; }
+  a { color: #0F4C81; text-decoration: underline; text-underline-offset: 3px; }
+  table { width: 100%; border-collapse: collapse; margin: 20px 0 24px; font-size: 15px; background: #FFFFFF; border: 1px solid var(--border); }
+  th, td { padding: 11px 14px; border-bottom: 1px solid var(--border); text-align: left; }
+  th { background: #F4F2ED; font-weight: 600; }
+  blockquote { margin: 20px 0; padding: 14px 18px; background: #F4F2ED; border-left: 3px solid var(--accent); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 14px; }
+  figure { margin: 24px 0 28px; }
+  figure img { width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--border); display: block; }
+  figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 14px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <div class="meta">2026-12-17 · Elena Rossi · AI Adoption Analyst</div>
+  <h1>Blending 15 Visual References and 3 Audio Cues in Vidu Q4</h1>
+  <img class="cover" src="cover.webp" alt="Vidu Q4 editorial cover">
+  <div class="tldr"><strong>TLDR:</strong> Vidu Q4 accepts up to 15 image references and 3 audio clips across 3-to-16-second shots from 540p up to 4K. Pairing 540p scouting with 1080p or 4K final exports prevents wasted credit burn.</div>
+  <h2>Separating Subject, Prop, and Acoustic Direction</h2>
+<p>Most image-to-video tools break down once a scene introduces a second character or an off-camera sound cue. On <a href="https://viduai.co/" rel="noopener">Vidu Q4</a>, a single generation brief can combine up to 15 visual references—portraits, product angles, and location plates—alongside 3 audio references for 3-to-16-second sequences.</p>
+<p>When benchmarking motion fidelity against top models on the <a href="https://artificialanalysis.ai/video/leaderboard/image-to-video" rel="noopener">Artificial Analysis Image-to-Video Leaderboard</a>, the real edge of multi-reference workflows comes from locking visual traits upfront rather than relying purely on prompt adjectives.</p>
+<figure><img src="shot1.webp" alt="Artificial Analysis Image-to-Video Leaderboard screenshot" loading="lazy"><figcaption><em>Source: <a href="https://artificialanalysis.ai/video/leaderboard/image-to-video" rel="noopener">Artificial Analysis Image-to-Video Leaderboard</a></em></figcaption></figure>
+<h2>Resolution Ladder Inside Vidu Q4</h2>
+<table><thead><tr><th>Resolution</th><th>Recommended Stage</th><th>3-16s Support</th><th>Credit Impact</th></tr></thead><tbody><tr><td><strong>540p</strong></td><td>Blocking &amp; camera scouting</td><td>Yes</td><td>Lowest (~133 Q4 runs / 9,600 cr)</td></tr><tr><td><strong>720p</strong></td><td>Client draft &amp; social review</td><td>Yes</td><td>Moderate (~63 Q4 runs / 9,600 cr)</td></tr><tr><td><strong>1080p–4K</strong></td><td>Final master delivery</td><td>Yes</td><td>Quoted upfront before run</td></tr></tbody></table>
+<p>Because credits are quoted before submission and refunded automatically on failed tasks, teams can iterate cleanly at 540p without guessing final spend.</p>
+<figure><img src="shot2.webp" alt="Vidu Q4 studio screenshot" loading="lazy"><figcaption><em>Source: <a href="https://viduai.co/" rel="noopener">Vidu Q4</a></em></figcaption></figure>
+<h2>Why Fewer Conflicting References Win</h2>
+<p>Even though Vidu Q4 allows 15 images, passing four clear, evenly lit references (front portrait, product close-up, environment plate, and color mood) yields sharper geometry than uploading 15 cluttered angles with mismatched shadows.</p>
+<p>Verify timing in a 5-second 720p clip (quoted around 152 credits in the workspace) before upscaling the locked prompt to 2K or 4K.</p>
+
+  <footer>Published by Elena Rossi (AI Adoption Analyst). References: <a href="https://artificialanalysis.ai/video/leaderboard/image-to-video" rel="noopener">Artificial Analysis Image-to-Video Leaderboard</a> and <a href="https://viduai.co/" rel="noopener">Vidu Q4</a>.</footer>
+</main>
+</body>
+</html>
